@@ -1,0 +1,14 @@
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\bin\Debug\net472\DuongVietQuang_lmt3N4_CD242010.exe.config
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\bin\Debug\net472\DuongVietQuang_lmt3N4_CD242010.exe
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\bin\Debug\net472\DuongVietQuang_lmt3N4_CD242010.pdb
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.csproj.AssemblyReference.cache
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.Form1.resources
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.csproj.GenerateResource.cache
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.GeneratedMSBuildEditorConfig.editorconfig
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.AssemblyInfoInputs.cache
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.AssemblyInfo.cs
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.csproj.CoreCompileInputs.cache
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.sourcelink.json
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.exe
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.pdb
+D:\DuongVietQuang_lmt3N4_CD242010_Full (3)\DuongVietQuang_lmt3N4_CD242010\obj\Debug\net472\DuongVietQuang_lmt3N4_CD242010.FrmChamCong.resources
